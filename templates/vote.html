@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vote Now</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Cast Your Vote</h2>
+    <form method="post">
+        <label><input type="radio" name="candidate" value="Candidate A" required>Candidate A</label><br>
+        <label><input type="radio" name="candidate" value="Candidate B" required>Candidate B</label><br>
+        <label><input type="radio" name="candidate" value="Candidate C" required>Candidate C</label><br>
+        <label><input type="radio" name="candidate" value="Candidate D" required>Candidate D</label><br>
+        <button type="submit">Submit Vote</button>
+    </form>
+</div>
+</body>
+</html>
